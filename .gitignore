@@ -189,3 +189,5 @@ cython_debug/
 
 # Trained model artifacts (too large for git, e.g. the deep Random Forest is ~390MB)
 models/*.pkl
+# Anaconda / IDE project state
+anaconda_projects/

@@ -9,6 +9,9 @@ pip
 python-dotenv
 ruff
 scikit-learn
+scipy
+seaborn
+threadpoolctl
 tqdm
-typer
+
 -e .
